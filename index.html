@@ -1,17 +1,8 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Women Safety | Community Safety</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
-:root{--dark-amaranth:#6e0d25;--cream:#ffffb3;--sunlit-clay:#dcab6b;--walnut:#774e24;--dark-walnut:#6a381f;--ink-black:#0d1321ff;--deep-space-blue:#1d2d44ff;--blue-slate:#3e5c76ff;--dusty-denim:#748cabff;--eggshell:#f0ebd8ff;--bg:#faf7ef;--surface:#fffdf8;--ink:var(--dark-walnut);--muted:#826f5d;--accent:var(--dark-amaranth);--line:rgba(106,56,31,.14);--soft:rgba(220,171,107,.2);--success:#48634a;--warning:var(--walnut);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body[data-theme="navy"]{--bg:var(--eggshell);--surface:#f7f3e5;--ink:var(--ink-black);--muted:var(--blue-slate);--accent:var(--deep-space-blue);--line:rgba(13,19,33,.16);--soft:rgba(116,140,171,.24);--success:var(--blue-slate);--warning:var(--dusty-denim);color-scheme:light}
-body[data-theme="navy"] .sidebar,body[data-theme="navy"] .welcome-band,body[data-theme="navy"] .primary,body[data-theme="navy"] button:not(.ghost):not(.sos):not(.primary),body[data-theme="navy"] button.danger,body[data-theme="navy"] .sos,body[data-theme="navy"] .tl .d{background:var(--ink-black)}
-body[data-theme="navy"] .brand-mark,body[data-theme="navy"] .welcome-band .primary,body[data-theme="navy"] .sidebar-bottom button{background:var(--eggshell);color:var(--deep-space-blue)}
-body[data-theme="navy"] .sidebar nav a:hover,body[data-theme="navy"] .sidebar nav a.on{background:rgba(240,235,216,.12);color:var(--eggshell)}
-body[data-theme="navy"] .welcome-band p,body[data-theme="navy"] .band-aside p,body[data-theme="navy"] .nav-caption,body[data-theme="navy"] .brand-caption,body[data-theme="navy"] .sidebar nav a,body[data-theme="navy"] .sidebar-bottom p{color:rgba(240,235,216,.78)}
-body[data-theme="navy"] .welcome-band .primary:hover,body[data-theme="navy"] .primary:hover,body[data-theme="navy"] button:hover{background:var(--deep-space-blue)}
-body[data-theme="navy"] .profile-mark,body[data-theme="navy"] .notice-panel,body[data-theme="navy"] .ai,body[data-theme="navy"] .b,body[data-theme="navy"] .status-badge,body[data-theme="navy"] .pick.on{background:rgba(116,140,171,.18);color:var(--deep-space-blue)}
-body[data-theme="navy"] .ghost,body[data-theme="navy"] .text-link,body[data-theme="navy"] .report-entry:hover .report-title,body[data-theme="navy"] a{color:var(--deep-space-blue)}
-body[data-theme="navy"] .ghost{border-color:rgba(29,45,68,.35)}
-body[data-theme="dark"]{--bg:var(--ink-black);--surface:var(--deep-space-blue);--ink:var(--eggshell);--muted:var(--dusty-denim);--accent:var(--dusty-denim);--line:rgba(116,140,171,.22);--soft:rgba(62,92,118,.42);--success:var(--dusty-denim);--warning:var(--dusty-denim);color-scheme:dark}
+:root{--dark-amaranth:#6e0d25;--cream:#ffffb3;--sunlit-clay:#dcab6b;--walnut:#774e24;--dark-walnut:#6a381f;--ink-black:#0d1321ff;--deep-space-blue:#1d2d44ff;--blue-slate:#3e5c76ff;--dusty-denim:#748cabff;--eggshell:#f0ebd8ff;--bg:#faf7ef;--surface:#fffdf8;--ink:var(--dark-walnut);--muted:#826f5d;--accent:var(--dark-amaranth);--line:rgba(106,56,31,.14);--soft:rgba(220,171,107,.2);--success:#48634a;--warning:var(--walnut);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body[data-theme="dark"]{--bg:var(--ink-black);--surface:var(--deep-space-blue);--ink:var(--eggshell);--muted:#a8bbd3;--accent:var(--dusty-denim);--line:rgba(116,140,171,.22);--soft:rgba(62,92,118,.42);--success:var(--dusty-denim);--warning:var(--dusty-denim);color-scheme:dark}
 body[data-theme="dark"] h1,body[data-theme="dark"] h2,body[data-theme="dark"] h3,body[data-theme="dark"] .report-title,body[data-theme="dark"] label,body[data-theme="dark"] .stat b{color:var(--eggshell)}
 body[data-theme="dark"] .sidebar,body[data-theme="dark"] .welcome-band,body[data-theme="dark"] .primary,body[data-theme="dark"] button:not(.ghost):not(.sos):not(.primary),body[data-theme="dark"] button.danger,body[data-theme="dark"] .sos,body[data-theme="dark"] .tl .d{background:var(--deep-space-blue);color:var(--eggshell)}
 body[data-theme="dark"] .sidebar{border-right:1px solid rgba(116,140,171,.18)}
@@ -24,7 +15,7 @@ body[data-theme="dark"] input,body[data-theme="dark"] select,body[data-theme="da
 body[data-theme="dark"] .text-link,body[data-theme="dark"] .report-entry:hover .report-title,body[data-theme="dark"] .ghost,body[data-theme="dark"] a{color:var(--dusty-denim)}
 body[data-theme="dark"] .ghost{border-color:rgba(116,140,171,.42)}
 body[data-theme="dark"] .primary:hover,body[data-theme="dark"] .welcome-band .primary:hover,body[data-theme="dark"] button:not(.ghost):not(.sos):not(.primary):hover{background:var(--blue-slate)}
-body[data-theme="dark"] .Resolved{background:rgba(116,140,171,.2);color:var(--eggshell)}
+body[data-theme="dark"] .Resolved,body[data-theme="dark"] .Handled{background:rgba(116,140,171,.2);color:var(--eggshell)}
 body[data-theme="dark"] .Rejected,body[data-theme="dark"] .Escalated,body[data-theme="dark"] .t.err{background:var(--blue-slate);color:var(--eggshell)}
 body[data-theme="dark"] .t,body[data-theme="dark"] .t.warn{background:var(--blue-slate);color:var(--eggshell)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -43,7 +34,7 @@ a{color:var(--accent);cursor:pointer;font-weight:700}
 .sidebar{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:30px 20px 22px;background:var(--dark-amaranth);color:var(--cream)}
 .brand{display:flex;align-items:center;gap:12px;margin:0 0 48px;color:var(--cream);text-decoration:none}
 .brand-mark{width:42px;height:42px;display:grid;place-items:center;background:var(--cream);color:var(--dark-amaranth);font-family:Georgia,serif;font-size:25px;font-weight:700;border-radius:13px 13px 13px 4px}
-.brand-name{display:block;font-size:18px;line-height:1.15;letter-spacing:-.04em}
+.brand-name{display:block;font-size:18px;line-height:1.15;letter-spacing:-.04em;color:var(--eggshell)}
 .brand-caption{display:block;margin-top:5px;color:rgba(255,255,179,.68);font-size:10px;font-weight:700;letter-spacing:.11em}
 .nav-caption{margin:0 0 12px 12px;color:rgba(255,255,179,.58);font-size:11px;font-weight:700;letter-spacing:.04em}
 .sidebar nav{display:flex;flex-direction:column;gap:4px}
@@ -58,10 +49,8 @@ a{color:var(--accent);cursor:pointer;font-weight:700}
 .top{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px clamp(22px,4vw,62px);background:var(--surface);border-bottom:1px solid var(--line)}
 .breadcrumb{color:var(--muted);font-size:13px}
 .breadcrumb strong{color:var(--ink);font-weight:700}
-.top-actions{display:flex;align-items:center;gap:17px}
+.top-actions{display:flex;align-items:center;gap:17px;flex-wrap:wrap;justify-content:flex-end}
 .workspace-label{color:var(--muted);font-size:12px}
-.role-select{display:flex;align-items:center;gap:8px;margin:0;font-size:12px;color:var(--muted)}
-.role-select select{width:auto;min-width:134px;margin:0;padding:7px 28px 7px 10px;border:1px solid var(--line);border-radius:5px;background:var(--surface);color:var(--ink);font-size:13px}
 .profile-mark{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:var(--soft);color:var(--walnut);font-weight:700}
 .wrap{max-width:1510px;margin:0 auto;padding:38px clamp(22px,4vw,62px) 28px}
 main{min-width:0}
@@ -75,7 +64,6 @@ main{min-width:0}
 .welcome-band h2{max-width:550px;margin:0 0 10px;color:var(--cream);font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.65rem,2.6vw,2.3rem);font-weight:400;letter-spacing:-.035em}
 .welcome-band p{max-width:560px;margin:0 0 20px;color:rgba(255,255,179,.82)}
 .welcome-band .primary{background:var(--cream);color:var(--dark-amaranth)}
-.welcome-band .primary:hover{background:var(--sunlit-clay);color:var(--dark-walnut)}
 .band-aside{padding-left:25px;border-left:1px solid rgba(255,255,179,.25)}
 .band-aside p{margin:0;color:rgba(255,255,179,.72);font-size:12px}
 .band-aside strong{display:block;margin:2px 0 0;font-size:28px;font-weight:400;line-height:1.2}
@@ -96,10 +84,9 @@ main{min-width:0}
 .report-list{border-top:1px solid var(--line)}
 .report-entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .report-entry:last-child{border-bottom:0}
-.report-entry:hover .report-title{color:var(--dark-amaranth)}
 .report-title{display:block;color:var(--ink);font-weight:700;transition:color .18s}
 .report-meta{display:block;margin-top:4px;color:var(--muted);font-size:12px}
-.report-code{display:block;margin-bottom:2px;color:var(--walnut);font-size:11px;font-weight:700;letter-spacing:.025em}
+.report-code{display:block;margin-bottom:2px;color:var(--sunlit-clay);font-size:11px;font-weight:700;letter-spacing:.025em}
 .status-badge{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:4px;background:rgba(220,171,107,.2);color:var(--dark-walnut);font-size:11px;font-weight:700;white-space:nowrap}
 .status-badge::before{width:6px;height:6px;border-radius:50%;background:var(--sunlit-clay);content:""}
 .Resolved{background:rgba(72,99,74,.12);color:var(--success)}.Resolved::before{background:var(--success)}
@@ -109,23 +96,22 @@ main{min-width:0}
 .notice-panel h2{margin-bottom:10px}
 .notice-panel p{margin:0;color:var(--ink);font-size:14px}
 .notice-footer{display:flex;justify-content:space-between;gap:12px;margin-top:17px;padding-top:12px;border-top:1px solid rgba(119,78,36,.19);color:var(--muted);font-size:11px}
+.notice-footer span,.notice-panel .text-link{color:var(--eggshell)}
 .safety-panel{padding:21px 22px;background:var(--surface);border:1px solid var(--line);border-radius:7px}
 .safety-panel p{margin-bottom:15px;color:var(--muted);font-size:13px}
 .ghost{padding:9px 13px;background:transparent;color:var(--dark-amaranth);border:1px solid rgba(110,13,37,.3);border-radius:5px;font-weight:700}
-.ghost:hover{background:rgba(110,13,37,.06)}
+.ghost:hover{background:rgba(116,140,171,.2);color:var(--eggshell);border-color:rgba(116,140,171,.7)}
 main>h2{margin:0 0 20px;font-size:25px}
-.content-title{margin:0 0 18px;font-size:25px}
 .card{margin-bottom:16px;padding:22px 24px;background:var(--surface);border:1px solid var(--line);border-radius:7px}
 label{display:block;margin:0 0 14px;color:var(--ink);font-size:13px;font-weight:700}
 input,select,textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--line);border-radius:5px;background:#fffefa;color:var(--ink);font:inherit;font-weight:400}
 input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--sunlit-clay);outline-offset:2px}
 textarea{min-height:110px;resize:vertical}
 button:not(.ghost):not(.sos):not(.primary){padding:10px 16px;border:0;border-radius:5px;background:var(--dark-amaranth);color:var(--cream);font-weight:700}
-button:not(.ghost):not(.sos):not(.primary):hover{background:var(--dark-walnut)}
 button.danger{background:var(--dark-amaranth);color:var(--cream)}
 .mut{color:var(--muted)}.hint{font-size:.85rem;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.stat b{display:block;font-size:2rem}.tile{text-align:center;text-decoration:none;color:var(--ink);font-weight:700}.tile:hover{border-color:var(--dark-amaranth)}
+.stat b{display:block;font-size:2rem}
 .row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
 .b{padding:4px 9px;border-radius:4px;background:rgba(220,171,107,.2);color:var(--dark-walnut);font-size:.76rem;font-weight:700;white-space:nowrap}
 .ai{margin:12px 0;padding:14px 16px;background:rgba(220,171,107,.17);border-left:3px solid var(--sunlit-clay);border-radius:4px}
@@ -134,40 +120,25 @@ button.danger{background:var(--dark-amaranth);color:var(--cream)}
 .sos:hover{background:var(--dark-walnut)}
 .act{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
 .tl{display:flex;gap:8px;margin:14px 0}.tl div{flex:1;padding:10px;text-align:center;border-radius:5px;background:rgba(220,171,107,.15);color:var(--muted);font-size:.82rem}.tl .d{background:var(--dark-amaranth);color:var(--cream);font-weight:700}
-.ov{position:fixed;inset:0;background:rgba(40,22,17,.62);display:flex;align-items:center;justify-content:center;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));z-index:20}.md{max-width:500px;width:100%;max-height:100%;overflow:auto;margin:0}
+.ov{position:fixed;inset:0;background:rgba(5,8,16,.7);display:flex;align-items:center;justify-content:center;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));z-index:20}.md{max-width:500px;width:100%;max-height:100%;overflow:auto;margin:0}
 #toast{position:fixed;left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;z-index:30;pointer-events:none}
 .t{padding:11px 17px;border-radius:5px;background:var(--success);color:white;font-weight:700}.t.err{background:var(--dark-amaranth)}.t.warn{background:var(--walnut)}
 .pick{padding:13px 14px;border:1px solid var(--line);border-radius:5px;margin-bottom:9px;cursor:pointer}.pick.on{border-color:var(--sunlit-clay);background:rgba(220,171,107,.16)}
 .site-footer{margin-top:28px;padding-top:15px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+.authtabs{display:flex;gap:8px;margin:14px 0}.authtabs button{flex:1}
+button,.ghost,.text-link,a{transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+.top-actions .ghost{padding:8px 14px;white-space:nowrap}
+body[data-theme="dark"] .sidebar-bottom a{color:rgba(240,235,216,.88);text-decoration:underline;text-underline-offset:3px}
+body[data-theme="dark"] .sidebar-bottom a:hover{color:#fff}
+body[data-theme="dark"] .sidebar-bottom button:hover,body[data-theme="dark"] .welcome-band .primary:hover{background:#fff;color:var(--ink-black)}
+body[data-theme="dark"] .report-code{color:var(--sunlit-clay)}
 @media(max-width:1050px){.shell{grid-template-columns:220px minmax(0,1fr)}.sidebar{padding:24px 14px 18px}.welcome-band{grid-template-columns:minmax(0,1fr) 190px;padding:25px}.dashboard-grid{grid-template-columns:minmax(0,1.3fr) minmax(240px,.8fr)}.panel{padding:19px}}
 @media(max-width:780px){.shell{display:block}.sidebar{position:relative;z-index:2;height:auto;padding:13px 16px 0}.brand{margin:0 0 12px}.brand-mark{width:34px;height:34px;font-size:21px}.brand-caption{font-size:9px}.nav-caption,.sidebar-bottom{display:none}.sidebar nav{flex-direction:row;overflow-x:auto;gap:5px;padding:0 0 12px;scrollbar-width:none}.sidebar nav::-webkit-scrollbar{display:none}.sidebar nav a{flex:none;gap:7px;padding:9px 11px;font-size:12px;white-space:nowrap}.nav-icon{width:auto}.top{min-height:60px;padding:12px 18px}.top-actions{gap:10px}.workspace-label{display:none}.wrap{padding:26px 18px}.welcome-band{grid-template-columns:minmax(0,1fr) 145px;gap:18px;padding:22px}.band-aside{padding-left:17px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:nth-child(2){border-right:0}.metric:nth-child(-n+2){border-bottom:1px solid var(--line)}.dashboard-grid{grid-template-columns:1fr}}
-@media(max-width:520px){.top{align-items:flex-start}.breadcrumb{padding-top:8px}.role-select{display:block}.role-select span{display:none}.role-select select{min-width:118px;padding:7px 20px 7px 8px;font-size:12px}.profile-mark{display:none}.page-heading{align-items:flex-start;flex-direction:column;gap:15px}.page-heading .primary{width:100%}.welcome-band{grid-template-columns:1fr;gap:20px;padding:21px}.welcome-band h2{font-size:1.7rem}.band-aside{display:grid;grid-template-columns:1fr auto;align-items:center;padding:14px 0 0;border-left:0;border-top:1px solid rgba(255,255,179,.25)}.band-aside p:first-child{grid-column:1}.band-aside .band-number{grid-column:2;grid-row:1/3}.band-aside .band-note{grid-column:1}.band-divider{display:none}.metric{padding:14px}.metric strong{font-size:25px}.panel,.card{padding:18px}.section-header{flex-direction:column;gap:8px}.report-entry{grid-template-columns:minmax(0,1fr);gap:9px}.report-entry .status-badge{justify-self:start}.wrap{padding-top:21px}}
-.authtabs{display:flex;gap:8px;margin:14px 0}.authtabs button{flex:1}/* polish: hover/contrast fixes across themes */
-button,.ghost,.text-link,a{transition:background-color .15s ease,color .15s ease,border-color .15s ease}
-.top-actions{flex-wrap:wrap;justify-content:flex-end}
-.top-actions .ghost{padding:8px 14px;white-space:nowrap}
-.sidebar-bottom button:hover{background:#fff;color:var(--dark-amaranth)}
-.welcome-band .primary:hover{background:#fff;color:var(--dark-amaranth)}
-body[data-theme="navy"] .ghost:hover{background:rgba(29,45,68,.1);color:var(--ink-black);border-color:rgba(29,45,68,.55)}
-body[data-theme="dark"] .ghost:hover{background:rgba(116,140,171,.2);color:var(--eggshell);border-color:rgba(116,140,171,.7)}
-body[data-theme="navy"] .ghost,body[data-theme="navy"] .text-link{color:var(--ink-black)}
-body[data-theme="dark"] .ghost,body[data-theme="dark"] .text-link{color:#a9bdd6}
-body[data-theme="navy"] .sidebar-bottom a,body[data-theme="dark"] .sidebar-bottom a{color:rgba(240,235,216,.88);text-decoration:underline;text-underline-offset:3px}
-body[data-theme="navy"] .sidebar-bottom a:hover,body[data-theme="dark"] .sidebar-bottom a:hover{color:#fff}
-body[data-theme="navy"] .sidebar-bottom button:hover,body[data-theme="dark"] .sidebar-bottom button:hover,body[data-theme="navy"] .welcome-band .primary:hover,body[data-theme="dark"] .welcome-band .primary:hover{background:#fff;color:var(--ink-black)}
-body[data-theme="navy"] .primary:hover,body[data-theme="navy"] button:not(.ghost):hover{color:var(--eggshell)}
-body[data-theme="navy"] .sidebar-bottom button:not(.ghost):hover,body[data-theme="navy"] .welcome-band .primary:not(.ghost):hover,body[data-theme="dark"] .sidebar-bottom button:not(.ghost):not(.sos):not(.primary):hover{background:#fff;color:var(--ink-black)}
 @media(max-width:640px){.top{padding:12px 16px;align-items:flex-start;flex-direction:column;gap:10px}.top-actions{justify-content:flex-start;gap:10px}.act{flex-wrap:wrap}}
-body[data-theme="dark"]{--muted:#a8bbd3}
-body[data-theme="navy"] .brand-name,body[data-theme="dark"] .brand-name{color:var(--eggshell)}
-body[data-theme="dark"] .report-code{color:var(--sunlit-clay)}
-body[data-theme="dark"] .notice-footer span,body[data-theme="dark"] .notice-panel .text-link{color:var(--eggshell)}
-body[data-theme="dark"] .sidebar-bottom button:not(.ghost):not(.sos):not(.primary){background:var(--eggshell);color:var(--ink-black)}
-</style></head><body data-theme="classic"><div id="app"></div><div id="toast"></div><div id="modal"></div>
+@media(max-width:520px){.top{align-items:flex-start}.breadcrumb{padding-top:8px}.profile-mark{display:none}.page-heading{align-items:flex-start;flex-direction:column;gap:15px}.page-heading .primary{width:100%}.welcome-band{grid-template-columns:1fr;gap:20px;padding:21px}.welcome-band h2{font-size:1.7rem}.band-aside{display:grid;grid-template-columns:1fr auto;align-items:center;padding:14px 0 0;border-left:0;border-top:1px solid rgba(255,255,179,.25)}.band-aside p:first-child{grid-column:1}.band-aside .band-number{grid-column:2;grid-row:1/3}.band-aside .band-note{grid-column:1}.band-divider{display:none}.metric{padding:14px}.metric strong{font-size:25px}.panel,.card{padding:18px}.section-header{flex-direction:column;gap:8px}.report-entry{grid-template-columns:minmax(0,1fr);gap:9px}.report-entry .status-badge{justify-self:start}.wrap{padding-top:21px}}
+</style></head><body data-theme="dark"><div id="app"></div><div id="toast"></div><div id="modal"></div>
 <script>
 const $=s=>document.querySelector(s),v=i=>((document.getElementById(i)||{}).value||'').trim();
-const savedTheme=localStorage.getItem('safe-report-theme')||'classic';
-document.body.dataset.theme=savedTheme;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const toast=(m,t='ok')=>{$('#toast').innerHTML=`<div class="t ${t}">${esc(m)}</div>`;clearTimeout(toast.h);toast.h=setTimeout(()=>$('#toast').innerHTML='',3200)};
 const modal=h=>{$('#modal').innerHTML=h?`<div class="ov" onclick="if(event.target===this)modal('')"><div class="card md">${h}</div></div>`:''};
@@ -176,13 +147,16 @@ const TA=(l,id)=>`<label>${l}<textarea id="${id}"></textarea></label>`;
 const Sel=(l,id,o)=>`<label>${l}<select id="${id}">${o.map(x=>Array.isArray(x)?`<option value="${esc(x[0])}">${esc(x[1])}</option>`:`<option>${esc(x)}</option>`).join('')}</select></label>`;
 const b=s=>`<span class="b ${s.replace(/\W/g,'')}">${s}</span>`;
 const today=()=>new Date().toISOString().slice(0,10);
-const S={user:null,page:'dash',rv:null,wd:null,rt:null,theme:savedTheme,
+const S={user:null,page:'dash',rv:null,wd:null,rt:null,
 users:[{name:'Rina Reporter',email:'reporter@demo.com',pw:'1234',role:'Reporter'},{name:'Mo Moderator',email:'mod@demo.com',pw:'1234',role:'Support Moderator'},{name:'Ali Admin',email:'admin@demo.com',pw:'1234',role:'System Administrator'}],
 reports:[{id:'RPT-1001',title:'Followed after evening class',loc:'Central Market',desc:'A man followed me for three blocks and kept taking photos.',cat:'Harassment',conf:92,pri:'Normal',status:'Under Review',ev:['photo1.jpg'],owner:'reporter@demo.com',date:'2026-11-28'},{id:'RPT-1002',title:'Phone snatched',loc:'Bus terminal',desc:'Someone on a bike snatched my phone.',cat:'Theft / Robbery',conf:77,pri:'Normal',status:'Submitted',ev:[],owner:'reporter@demo.com',date:'2026-12-01'}],
 contacts:[],warnings:[],alerts:[{id:1,kind:'Safety',text:'Poorly lit area reported near Central Market after 9 PM. Travel in groups.',status:'Info',to:'all'}]};
 S.mode='in';
-const NAV={R:[['dash','Dashboard','⌂'],['submit','Submit Report','＋'],['view','View Reports','▤'],['track','Track Report','⌕'],['guide','Get Guidance (AI)','✳'],['evid','Upload Evidence','↥'],['contacts','Add Emergency Contacts','◉'],['sos','Send SOS','!'],['route','Find Safe-Route (AI)','↗'],['alerts','Receive Alerts','◌'],['classify','Classify Report (AI)','⌗']],
-M:[['dash','Dashboard','⌂'],['review','Review Report','✓'],['warn','Issue Warning','!'],['alerts','Receive Alerts','◌']]};
+/* Navigation follows the use case diagram:
+   Reporter: Sign Up/In, Submit Report, View Reports, Track Report, Get Guidance (AI), Upload Evidence, Add Emergency Contacts, Send SOS, Find Safe-Route (AI)
+   Support Moderator + System Administrator: Sign Up/In, Receive Alerts, Classify Report (AI), Review Report, Issue Warning */
+const NAV={R:[['dash','Dashboard','⌂'],['submit','Submit Report','＋'],['view','View Reports','▤'],['track','Track Report','⌕'],['guide','Get Guidance (AI)','✳'],['evid','Upload Evidence','↥'],['contacts','Add Emergency Contacts','◉'],['sos','Send SOS','!'],['route','Find Safe-Route (AI)','↗']],
+M:[['dash','Dashboard','⌂'],['review','Review Report','✓'],['classify','Classify Report (AI)','⌗'],['warn','Issue Warning','!'],['alerts','Receive Alerts','◌']]};
 const isR=()=>S.user.role==='Reporter',nav=()=>isR()?NAV.R:NAV.M;
 const mine=()=>isR()?S.reports.filter(r=>r.owner===S.user.email):S.reports;
 const go=p=>{S.page=p;S.rv=null;render()};
@@ -190,31 +164,31 @@ const signIn=()=>{const e=v('ae').toLowerCase(),p=(document.getElementById('ap')
 const signUp=()=>{const n=v('an'),e=v('ae').toLowerCase(),p=(document.getElementById('ap')||{}).value||'',r=v('ar');if(!n||!e||!p)return toast('Registration Failed. Fill up the required information','err');if(!/^\S+@\S+\.\S+$/.test(e))return toast('Registration Failed. Enter a valid email','err');if(p.length<6)return toast('Registration Failed. Password needs at least 6 characters','err');if(S.users.some(x=>x.email===e))return toast('Registration Failed. This email is already registered','err');S.users.push({name:n,email:e,pw:p,role:r});S.mode='in';toast('Registered Successfully');renderAuth()};
 const signOut=()=>{S.user=null;S.mode='in';S.page='dash';S.rv=null;render()};
 const setMode=m=>{S.mode=m;renderAuth()};
-function renderAuth(){const m=S.mode;$('#app').innerHTML=`<div style="min-height:100vh;display:grid;place-items:center;padding:24px"><div class="card" style="width:min(440px,100%)"><h1 style="margin:0 0 4px">Women Safety</h1><p class="mut" style="margin:0 0 6px">Report safely. Get help. Stay safe.</p><div class="authtabs"><button class="${m==='in'?'':'ghost'}" onclick="setMode('in')">Sign In</button><button class="${m==='up'?'':'ghost'}" onclick="setMode('up')">Sign Up</button></div>${m==='in'?F('Email','ae','email')+F('Password','ap','password')+`<button onclick="signIn()">Sign In</button><p class="hint">Demo accounts (password 1234): reporter@demo.com, mod@demo.com, admin@demo.com</p>`:F('Full name','an')+F('Email','ae','email')+F('Password (min 6 characters)','ap','password')+Sel('I am a','ar',['Reporter','Support Moderator','System Administrator'])+`<button onclick="signUp()">Sign Up</button>`}</div></div>`}
-const switchTheme=theme=>{S.theme=theme;document.body.dataset.theme=theme;localStorage.setItem('safe-report-theme',theme);};
+const authEnter=ev=>{if(ev.key==='Enter'&&ev.target.tagName!=='BUTTON'){ev.preventDefault();S.mode==='in'?signIn():signUp()}};
+function renderAuth(){const m=S.mode;$('#app').innerHTML=`<div style="min-height:100vh;display:grid;place-items:center;padding:24px" onkeydown="authEnter(event)"><div class="card" style="width:min(440px,100%)"><h1 style="margin:0 0 4px">Women Safety</h1><p class="mut" style="margin:0 0 6px">Report safely. Get help. Stay safe.</p><div class="authtabs"><button class="${m==='in'?'':'ghost'}" onclick="setMode('in')">Sign In</button><button class="${m==='up'?'':'ghost'}" onclick="setMode('up')">Sign Up</button></div>${m==='in'?F('Email','ae','email')+F('Password','ap','password')+`<button onclick="signIn()">Sign In</button><p class="hint">Demo accounts (password 1234): reporter@demo.com, mod@demo.com, admin@demo.com</p>`:F('Full name','an')+F('Email','ae','email')+F('Password (min 6 characters)','ap','password')+Sel('I am a','ar',['Reporter','Support Moderator','System Administrator'])+`<button onclick="signUp()">Sign Up</button>`}</div></div>`;const first=document.getElementById(m==='in'?'ae':'an');if(first)first.focus()}
 const CATS={'Harassment':/harass|follow|stalk|catcall|touch|হয়রানি|পিছু|অনুসরণ|উত্ত্যক্ত|ইভটিজ|স্পর্শ/,'Domestic Violence':/domestic|husband|abuse|home|পারিবারিক|স্বামী|নির্যাতন|ঘরে/,'Cyber Crime':/online|cyber|hack|blackmail|message|account|অনলাইন|সাইবার|হ্যাক|ব্ল্যাকমেইল|মেসেজ|অ্যাকাউন্ট/,'Theft / Robbery':/steal|theft|rob|snatch|stolen|চুরি|ছিনতাই|ডাকাতি/,'Physical Assault':/attack|hit|beat|assault|hurt|punch|আক্রমণ|মারধর|আঘাত|পিটিয়ে|হামলা/};
 function classify(t){t=t.toLowerCase();let best='Other',n=0;for(const k in CATS){const m=t.match(new RegExp(CATS[k].source,'g'));if(m&&m.length>n){n=m.length;best=k}}
 return{cat:best,conf:n?Math.min(96,62+n*14):41,pri:/weapon|knife|gun|kill|urgent|অস্ত্র|ছুরি|খুন|জরুরি/.test(t)?'High':'Normal'}}
 const cls=c=>`<div class="ai">AI-assisted classification: <b>${c.cat}</b>, ${c.pri} priority, confidence ${c.conf}%<br>${c.conf<70?'Low confidence. Sent to a moderator for review.':'Report classified by AI.'}</div>`;
 const P={};
 function render(){if(!S.user)return renderAuth();const u=S.user,current=nav().find(x=>x[0]===S.page)||nav()[0],initial=u.name.charAt(0).toUpperCase();
-$('#app').innerHTML=`<div class="shell"><aside class="sidebar"><a class="brand" onclick="go('dash')"><span class="brand-mark">W</span><span><span class="brand-name">Women Safety</span><span class="brand-caption">COMMUNITY SAFETY</span></span></a><p class="nav-caption">YOUR WORKSPACE</p><nav>${nav().map(([k,l,i])=>`<a class="${k===S.page?'on':''}" aria-current="${k===S.page?'page':'false'}" onclick="go('${k}')"><span class="nav-icon">${i}</span>${l}</a>`).join('')}</nav>${isR()?`<div class="sidebar-bottom"><p>Here when you need us</p><a onclick="go('guide')">Browse safety guidance</a><button onclick="go('sos')">Start emergency SOS</button></div>`:''}</aside><div class="workspace"><header class="top"><div class="breadcrumb">Women Safety <span aria-hidden="true">/</span> <strong>${current[1]}</strong></div><div class="top-actions"><span class="workspace-label">Workspace view</span><label class="role-select"><span>Theme</span><select aria-label="Color theme" onchange="switchTheme(this.value)"><option value="classic" ${S.theme==='classic'?'selected':''}>Classic</option><option value="navy" ${S.theme==='navy'?'selected':''}>Ink &amp; Eggshell</option><option value="dark" ${S.theme==='dark'?'selected':''}>Dark Mode</option></select></label><span class="workspace-label">${esc(u.name)} · ${esc(u.role)}</span><button class="ghost" onclick="signOut()">Sign out</button><div class="profile-mark" aria-label="${esc(u.name)}">${initial}</div></div></header><div class="wrap"><main>${P[S.page]()}${S.page==='dash'?'':`<div class="act" style="justify-content:flex-start"><button class="ghost" onclick="go('dash')">Go to Dashboard</button></div>`}</main><footer class="site-footer">Women Safety · A safer community starts with being heard.</footer></div></div></div>`}
+$('#app').innerHTML=`<div class="shell"><aside class="sidebar"><a class="brand" onclick="go('dash')"><span class="brand-mark">W</span><span><span class="brand-name">Women Safety</span><span class="brand-caption">COMMUNITY SAFETY</span></span></a><p class="nav-caption">YOUR WORKSPACE</p><nav>${nav().map(([k,l,i])=>`<a class="${k===S.page?'on':''}" aria-current="${k===S.page?'page':'false'}" onclick="go('${k}')"><span class="nav-icon">${i}</span>${l}</a>`).join('')}</nav>${isR()?`<div class="sidebar-bottom"><p>Here when you need us</p><a onclick="go('guide')">Browse safety guidance</a><button onclick="go('sos')">Start emergency SOS</button></div>`:''}</aside><div class="workspace"><header class="top"><div class="breadcrumb">Women Safety <span aria-hidden="true">/</span> <strong>${current[1]}</strong></div><div class="top-actions"><span class="workspace-label">${esc(u.name)} · ${esc(u.role)}</span><button class="ghost" onclick="signOut()">Sign out</button><div class="profile-mark" aria-label="${esc(u.name)}">${initial}</div></div></header><div class="wrap"><main>${P[S.page]()}${S.page==='dash'?'':`<div class="act" style="justify-content:flex-start"><button class="ghost" onclick="go('dash')">Go to Dashboard</button></div>`}</main><footer class="site-footer">Women Safety · A safer community starts with being heard.</footer></div></div></div>`}
 /* dashboard */
-P.dash=()=>{const m=mine(),n=a=>m.filter(r=>a.includes(r.status)).length,notice=S.alerts.find(a=>a.kind==='Safety'&&a.to==='all'),active=m.filter(r=>['Submitted','Under Review'].includes(r.status));
+P.dash=()=>{const m=mine(),n=a=>m.filter(r=>a.includes(r.status)).length,notice=S.alerts.find(a=>a.kind==='Safety'&&a.to==='all'),myWarn=S.warnings.find(w=>w.email===S.user.email),active=m.filter(r=>['Submitted','Under Review'].includes(r.status));
 const st=isR()?[['My reports',m.length,'view'],['In progress',n(['Submitted','Under Review']),'track'],['Resolved',n(['Resolved']),'view'],['Emergency contacts',S.contacts.filter(c=>c.o===S.user.email).length,'contacts']]:[['Pending review',n(['Submitted','Under Review']),'review'],['Total reports',m.length,'review'],['New SOS alerts',S.alerts.filter(a=>a.kind==='SOS'&&a.status==='New').length,'alerts'],['Warnings issued',S.warnings.length,'warn']];
-const latest=m.slice(0,4);
-return`<section class="page-heading"><div><h1>Welcome, ${esc(S.user.name.split(' ')[0])}</h1><p>Your safety workspace is ready when you need it.</p></div><button class="primary" onclick="go('submit')"><span class="plus">+</span>Make a report</button></section>
-<section class="welcome-band"><div><h2>Being heard is the first step to feeling safer.</h2><p>Report an incident, keep track of updates, and find practical support in one private space.</p><button class="primary" onclick="go('submit')">Start a report <span aria-hidden="true">→</span></button></div><div class="band-aside"><p>Your reports</p><span class="band-number">${m.length}</span><p class="band-note">submitted in this workspace</p><div class="band-divider"></div><p>Needs follow-up</p><strong>${active.length}</strong></div></section>
+const latest=m.slice(0,4),noticeText=myWarn?'Warning from moderation: '+myWarn.msg:notice?notice.text:'';
+return`<section class="page-heading"><div><h1>Welcome, ${esc(S.user.name.split(' ')[0])}</h1><p>Your safety workspace is ready when you need it.</p></div>${isR()?`<button class="primary" onclick="go('submit')"><span class="plus">+</span>Make a report</button>`:`<button class="primary" onclick="go('review')">Review reports <span aria-hidden="true">→</span></button>`}</section>
+<section class="welcome-band"><div><h2>${isR()?'Being heard is the first step to feeling safer.':'Every report deserves a careful, fair review.'}</h2><p>${isR()?'Report an incident, keep track of updates, and find practical support in one private space.':'Review reports, classify them with AI, respond to alerts and issue warnings from one place.'}</p>${isR()?`<button class="primary" onclick="go('submit')">Start a report <span aria-hidden="true">→</span></button>`:`<button class="primary" onclick="go('alerts')">View alerts <span aria-hidden="true">→</span></button>`}</div><div class="band-aside"><p>${isR()?'Your reports':'All reports'}</p><span class="band-number">${m.length}</span><p class="band-note">${isR()?'submitted in this workspace':'in the review system'}</p><div class="band-divider"></div><p>Needs follow-up</p><strong>${active.length}</strong></div></section>
 <section class="metrics" aria-label="Report overview">${st.map(([k,x,p])=>`<div class="metric" role="button" tabindex="0" onclick="go('${p}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();go('${p}')}"><span>${k}</span><strong>${x}</strong></div>`).join('')}</section>
-<div class="dashboard-grid"><section class="panel"><div class="section-header"><div><h2>Recent reports</h2><p>Your latest submissions and their current status.</p></div><a class="text-link" onclick="go('view')">View all reports →</a></div>${latest.length?`<div class="report-list">${latest.map(r=>`<div class="report-entry" role="button" tabindex="0" onclick="openR('${r.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openR('${r.id}')}"><div><span class="report-code">${esc(r.id)}</span><span class="report-title">${esc(r.title)}</span><span class="report-meta">${esc(r.cat)} · ${esc(r.loc)} · ${esc(r.date)}</span></div><span class="status-badge ${r.status.replace(/\\s/g,'')}">${esc(r.status)}</span></div>`).join('')}</div>`:'<p class="mut">No reports yet. When you submit one, its updates will appear here.</p>'}</section>
-<aside class="side-stack"><section class="notice-panel"><h2>Community notice</h2><p>${notice?esc(notice.text):'There are no active community notices right now.'}</p><div class="notice-footer"><span>${notice?'Safety update':'Community updates'}</span><a class="text-link" onclick="go('alerts')">All alerts →</a></div></section><section class="safety-panel"><h2>Keep your support close</h2><p>Add trusted people so you can reach them quickly when you need help.</p><button class="ghost" onclick="go('contacts')">Manage emergency contacts</button></section></aside></div>`};
+<div class="dashboard-grid"><section class="panel"><div class="section-header"><div><h2>Recent reports</h2><p>${isR()?'Your latest submissions and their current status.':'The latest reports in the system.'}</p></div>${isR()?`<a class="text-link" onclick="go('view')">View all reports →</a>`:`<a class="text-link" onclick="go('review')">Review reports →</a>`}</div>${latest.length?`<div class="report-list">${latest.map(r=>`<div class="report-entry" role="button" tabindex="0" onclick="openR('${r.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openR('${r.id}')}"><div><span class="report-code">${esc(r.id)}</span><span class="report-title">${esc(r.title)}</span><span class="report-meta">${esc(r.cat)} · ${esc(r.loc)} · ${esc(r.date)}</span></div><span class="status-badge ${r.status.replace(/\s/g,'')}">${esc(r.status)}</span></div>`).join('')}</div>`:'<p class="mut">No reports yet. When you submit one, its updates will appear here.</p>'}</section>
+<aside class="side-stack"><section class="notice-panel"><h2>${myWarn?'Moderator warning':'Community notice'}</h2><p>${noticeText?esc(noticeText):'There are no active community notices right now.'}</p><div class="notice-footer"><span>${myWarn?'Warning':notice?'Safety update':'Community updates'}</span>${isR()?'':`<a class="text-link" onclick="go('alerts')">All alerts →</a>`}</div></section>${isR()?`<section class="safety-panel"><h2>Keep your support close</h2><p>Add trusted people so you can reach them quickly when you need help.</p><button class="ghost" onclick="go('contacts')">Manage emergency contacts</button></section>`:`<section class="safety-panel"><h2>AI classification</h2><p>Open any report and run or confirm its AI classification.</p><button class="ghost" onclick="go('classify')">Classify a report</button></section>`}</aside></div>`};
 /* submit + classify */
 P.submit=()=>`<h2>Submit Report</h2><div class="card"><p class="mut">You can write in Bangla or English. / বাংলা বা ইংরেজিতে লিখতে পারেন।</p>${F('Incident title','t')}${F('Location','l')}${TA('What happened?','d')}<label>Evidence (optional)<input id="f" type="file"></label><button onclick="doSubmit()">Submit report</button></div>`;
 function doSubmit(){const t=v('t'),l=v('l'),d=v('d');if(!t||!l||!d)return toast('Report Not Submitted. Fill up the required details','err');const c=classify(t+' '+d),f=$('#f').files[0];
 const r={id:'RPT-'+(1001+S.reports.length),title:t,loc:l,desc:d,cat:c.cat,conf:c.conf,pri:c.pri,status:c.conf<70?'Under Review':'Submitted',ev:f?[f.name]:[],owner:S.user.email,date:today()};S.reports.unshift(r);
 modal(`<h3>Report Submitted Successfully</h3><p>Your tracking code is <b>${r.id}</b>.</p>${cls(c)}<div class="act"><button class="ghost" onclick="modal('');go('dash')">Go to Dashboard</button><button onclick="modal('');go('track')">Track report</button></div>`)}
-P.classify=()=>{const m=mine();return`<h2>Classify Report (AI)</h2><div class="card">${m.length?Sel('Choose a report','cr',m.map(r=>[r.id,`${r.id}: ${r.title}`]))+`<button onclick="doClass()">Classify with AI</button><div id="out"></div>`:'<p>No reports yet. Submit one first.</p>'}</div>`};
-function doClass(){const r=S.reports.find(x=>x.id===v('cr')),c=classify(r.title+' '+r.desc);r.cat=c.cat;r.conf=c.conf;r.pri=c.pri;if(c.conf<70)r.status='Under Review';$('#out').innerHTML=cls(c)}
+P.classify=()=>{const m=mine();return`<h2>Classify Report (AI)</h2><div class="card">${m.length?Sel('Choose a report','cr',m.map(r=>[r.id,`${r.id}: ${r.title}`]))+`<button onclick="doClass()">Classify with AI</button><div id="out"></div>`:'<p>No reports yet.</p>'}</div>`};
+function doClass(){const r=S.reports.find(x=>x.id===v('cr')),c=classify(r.title+' '+r.desc);r.cat=c.cat;r.conf=c.conf;r.pri=c.pri;if(c.conf<70&&r.status==='Submitted')r.status='Under Review';$('#out').innerHTML=cls(c)+`<p class="hint">Classification confirmed and attached to ${esc(r.id)}.</p>`}
 /* view + track */
 const rowR=r=>`<div class="row" style="cursor:pointer" onclick="openR('${r.id}')"><div><b>${r.id}</b> ${esc(r.title)}<div class="mut">${r.cat}, ${esc(r.loc)}, ${r.date}</div></div>${b(r.status)}</div>`;
 P.view=()=>{const m=mine();return`<h2>View Reports</h2><div class="card">${m.length?m.map(rowR).join(''):'<p>No Reports Found. Submit your first report.</p>'}</div>`};
@@ -242,14 +216,15 @@ P.route=()=>`<h2>Find Safe-Route (AI)</h2><div class="card">${F('Current locatio
 function doRoute(){const d=v('rd'),s=v('rs');if(!s||!d)return toast('Enter the location and destination','err');
 S.rt=['Main road via lit avenue','Market street route','Shortcut through side lanes'].map((n,i)=>({n,sc:55+hs(s+d+i)%43,m:10+hs(d+s+i)%25,i})).sort((a,b)=>b.sc-a.sc);S.rs=0;drawRt()}
 function drawRt(){$('#out').innerHTML=`<h3>Routes to ${esc(v('rd'))}</h3>${S.rt.map((r,k)=>`<div class="pick ${k==S.rs?'on':''}" onclick="S.rs=${k};drawRt()"><b>${r.n}</b> ${k==0?b('Safest'):''}<div class="mut">Safety score ${r.sc}/100, ${r.m} min</div></div>`).join('')}<button onclick="toast('Navigation started via '+S.rt[S.rs].n)">Start navigation</button>`}
-/* alerts */
-P.alerts=()=>{const l=S.alerts.filter(a=>a.to==='all'||a.to===S.user.email||(!isR()&&a.to==='staff'));return`<h2>Receive Alerts</h2><div class="card">${l.length?l.map(a=>`<div class="row"><div><b>${a.kind}</b> ${b(a.status)}<div>${esc(a.text)}</div></div></div>`).join(''):'<p>Alert Not Available</p>'}</div>`};
+/* alerts (Support Moderator and System Administrator) */
+P.alerts=()=>{const l=S.alerts.filter(a=>a.to==='all'||a.to===S.user.email||a.to==='staff');return`<h2>Receive Alerts</h2><div class="card">${l.length?l.map(a=>`<div class="row"><div><b>${a.kind}</b> ${b(a.status)}<div>${esc(a.text)}</div></div>${a.kind==='SOS'&&a.status==='New'?`<button onclick="handleA(${a.id})">Mark handled</button>`:''}</div>`).join(''):'<p>Alert Not Available</p>'}</div>`};
+function handleA(id){const a=S.alerts.find(x=>x.id===id);if(!a)return;a.status='Handled';toast('Alert marked as handled');render()}
 /* review */
 P.review=()=>{const r=S.reports.find(x=>x.id===S.rv),q=S.reports.filter(x=>x.status==='Submitted'||x.status==='Under Review');
 return`<h2>Review Report</h2>`+(r?`<div class="card"><h3>${r.id}: ${esc(r.title)}</h3>${b(r.status)}<p>${esc(r.desc)}</p><p class="mut">Location: ${esc(r.loc)}<br>Evidence: ${r.ev.length?r.ev.map(esc).join(', '):'none'}</p>${cls({cat:r.cat,conf:r.conf,pri:r.pri})}${TA('Review notes','rn')}${Sel('Decision','ra',['Mark Resolved','Escalate','Reject (invalid report)'])}<div class="act"><button class="ghost" onclick="S.rv=null;render()">Back</button><button onclick="doReview()">Save decision</button></div></div>`:`<div class="card">${q.length?q.map(x=>`<div class="row"><div><b>${x.id}</b> ${esc(x.title)}<div class="mut">${x.cat}, ${x.pri} priority</div></div><button onclick="S.rv='${x.id}';render()">Open</button></div>`).join(''):'<p>No pending reports.</p>'}</div>`)};
 function doReview(){const r=S.reports.find(x=>x.id===S.rv),a=v('ra');r.status=a.startsWith('Mark')?'Resolved':a=='Escalate'?'Escalated':'Rejected';r.notes=v('rn');S.rv=null;toast('Report Status Updated');render()}
 /* warning */
 P.warn=()=>{const us=S.users.filter(x=>x.email!==S.user.email);return`<h2>Issue Warning</h2><div class="card">${Sel('Select a user','wu',us.map(x=>[x.email,`${x.name} (${x.role})`]))}${TA('Warning message','wm')}<button onclick="issueW()">Issue warning</button></div><div class="card"><h3>Issued warnings</h3>${S.warnings.length?S.warnings.map(w=>`<div class="row"><div><b>${w.id}</b> to ${esc(w.to)}<div class="mut">${esc(w.msg)}</div></div></div>`).join(''):'<p class="mut">None yet.</p>'}</div>`};
-function issueW(){const m=v('wm'),e=v('wu'),u=S.users.find(x=>x.email===e);if(!m)return toast('Write the warning message','err');if(!u)return toast('Warning Not Issued','err');S.warnings.unshift({id:'WRN-'+(S.warnings.length+1),to:u.name,msg:m});S.alerts.unshift({id:Date.now(),kind:'Warning',text:`Warning from ${S.user.role}: ${m}`,status:'New',to:u.email});toast('Warning Issued Successfully');render()}
+function issueW(){const m=v('wm'),e=v('wu'),u=S.users.find(x=>x.email===e);if(!m)return toast('Write the warning message','err');if(!u)return toast('Warning Not Issued','err');S.warnings.unshift({id:'WRN-'+(S.warnings.length+1),to:u.name,email:u.email,msg:m});S.alerts.unshift({id:Date.now(),kind:'Warning',text:`Warning from ${S.user.role}: ${m}`,status:'New',to:u.email});toast('Warning Issued Successfully');render()}
 render();
 </script></body></html>

@@ -44,8 +44,8 @@ This repository holds the clickable prototype built for the SE 231 Software Anal
 | Role | What they do |
 |---|---|
 | **Reporter** | Submits and tracks reports, uploads evidence, gets AI guidance and safe routes, manages emergency contacts, sends SOS, receives alerts. |
-| **Support Moderator** | Reviews reports, updates their status, issues warnings, sees SOS alerts. |
-| **System Administrator** | Reviews reports and issues warnings in the same way as a moderator. |
+| **Support Moderator** | Signs up and signs in, receives alerts (including SOS), classifies and reviews reports, updates their status, issues warnings. |
+| **System Administrator** | Signs up and signs in, receives alerts, classifies and reviews reports, and issues warnings in the same way as a moderator. |
 
 ## Features (14 use cases)
 
@@ -61,15 +61,16 @@ This repository holds the clickable prototype built for the SE 231 Software Anal
 | 08 | Add Emergency Contacts | Reporter | **Add Emergency Contacts** |
 | 09 | Send SOS | Reporter | **Send SOS** (confirmation, then alert) |
 | 10 | Find Safe-Route (AI) | Reporter | **Find Safe-Route (AI)** |
-| 11 | Receive Alerts | Reporter, staff | **Receive Alerts** |
-| 12 | Classify Report (AI) | Reporter | Runs on submit, and **Classify Report (AI)** |
+| 11 | Receive Alerts | Reporter, Moderator, Admin | **Receive Alerts** (reporters see warnings and notices, staff see SOS alerts) |
+| 12 | Classify Report (AI) | Moderator, Admin | Runs automatically on submit, and **Classify Report (AI)** in the staff menu |
 | 13 | Review Report | Moderator, Admin | **Review Report** |
 | 14 | Issue Warning | Moderator, Admin | **Issue Warning** (select a user, write a message) |
 
 Other details:
 
 - **Bangla and English input.** Reports and guidance queries can be written in either language.
-- **Three themes.** Classic, Ink & Eggshell, and Dark Mode. The choice is remembered in the browser.
+- **Dark mode only.** One dark theme with high-contrast, bright action buttons. There is no theme switcher.
+- **Keyboard friendly.** Press Enter on the Sign In or Sign Up form to submit it.
 - **Responsive layout** for desktop and mobile.
 
 ## Out of scope
@@ -83,13 +84,13 @@ Emergency dispatch, police investigation, legal judgment, and integration with p
 The prototype is a single HTML file with no build step and no dependencies.
 
 1. Download or clone this repository.
-2. Open `SafeReport_Prototype.html` in a modern browser (Chrome, Edge, Firefox or Safari).
+2. Open `index.html` in a modern browser (Chrome, Edge, Firefox or Safari).
 
 Or serve it locally:
 
 ```bash
 python3 -m http.server 8000
-# then open http://localhost:8000/SafeReport_Prototype.html
+# then open http://localhost:8000/index.html
 ```
 
 An internet connection is only needed for the Google Fonts typeface. Without it, the page falls back to the system font.
@@ -110,7 +111,7 @@ You can also create your own account on the **Sign Up** tab (password of at leas
 2. Open **Track Report** and enter the ID to see its status.
 3. Open **Add Emergency Contacts** and save a contact, then press **Send SOS** and confirm.
 4. Try **Get Guidance (AI)** and **Find Safe-Route (AI)**.
-5. Click **Sign out**, then sign in as the **Support Moderator**. Open **Receive Alerts** to see the SOS, then **Review Report** to update a report's status.
+5. Click **Sign out**, then sign in as the **Support Moderator** (type the password and press Enter). Open **Receive Alerts** to see the SOS, try **Classify Report (AI)**, then **Review Report** to update a report's status.
 6. Open **Issue Warning**, select a user and send a warning. Sign in as that user to see it under **Receive Alerts**.
 
 ---
@@ -119,11 +120,11 @@ You can also create your own account on the **Sign Up** tab (password of at leas
 
 | Area | Behaviour in this prototype |
 |---|---|
-| Classification | Keyword-based, in English and Bangla. Categories: Harassment, Domestic Violence, Cyber Crime, Theft / Robbery, Physical Assault, Other. It also sets a priority (High or Normal) and a confidence score. Low-confidence reports go to a moderator. |
+| Classification | Runs automatically when a report is submitted. Moderators and admins can also re-run it from **Classify Report (AI)**. Keyword-based, in English and Bangla. Categories: Harassment, Domestic Violence, Cyber Crime, Theft / Robbery, Physical Assault, Other. It also sets a priority (High or Normal) and a confidence score. Low-confidence reports go to a moderator. |
 | Guidance | Rule-based advice for being followed, harassment, online abuse, violence or threats, and theft. Answers come back in Bangla when the question is written in Bangla. |
 | Safe route | Three simulated routes with a safety score and travel time. |
 | SOS and live location | Simulated. The alert is shown to moderators and the contacts' names are listed, but nothing is sent and the browser location is not used. |
-| Data | Held in memory. It resets when the page is reloaded. Only the theme choice is saved, in the browser's local storage. |
+| Data | Held in memory. It resets when the page is reloaded. Nothing is saved in the browser. |
 
 ### Known limitations
 
@@ -148,7 +149,7 @@ The full analysis and design document covers:
 
 ## Tech stack
 
-HTML, CSS and vanilla JavaScript in one file. No frameworks or build tools.
+HTML, CSS and vanilla JavaScript in one file (`index.html`). No frameworks or build tools.
 
 ## License
 

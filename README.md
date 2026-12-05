@@ -69,7 +69,7 @@ This repository holds the clickable prototype built for the SE 231 Software Anal
 Other details:
 
 - **Bangla and English input.** Reports and guidance queries can be written in either language.
-- **Dark mode only.** One dark theme with high-contrast, bright action buttons. There is no theme switcher.
+- **Soft pink, mobile-style design.** One light pink theme with rounded cards, pill buttons, a bottom navigation bar (with a **More** menu for every feature) and gentle animations. Animations are switched off for people who prefer reduced motion. There is no theme switcher.
 - **Keyboard friendly.** Press Enter on the Sign In or Sign Up form to submit it.
 - **Responsive layout** for desktop and mobile.
 
